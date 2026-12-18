@@ -1,5 +1,16 @@
 # ChangeLog
 
+0.8.1.1 (2026-12)
+    * Community release: backport of the MMU detection fixes from
+      prusa3d/Prusa-Link PRs #1069 and #1080, which have not been part of any
+      stable release yet (upstream issue #1010)
+    * Detect the MMU on the MK2.5, MK2.5S and MK3 too, not only on the MK3S
+    * Accept the MK3 with the MMU enabled, it was refused as an unsupported
+      printer
+    * Notice the MMU turned on or off in the printer menu while PrusaLink
+      runs, including its firmware version
+    * Do not keep the printer busy when the MMU version cannot be read
+
 0.8.1 (2024-06-28)
     * Add a v4l2 workaround so broken camera handles are disqualified from scan
 
